@@ -1,0 +1,33 @@
+ALTAIRA COLLECTION
+Studio Batik 5.0  /  Paket offline untuk PC
+
+1. Ekstrak seluruh ZIP.
+2. Buka folder Altaira-Studio. Klik dua kali index.html di Chrome atau Edge.
+   Di Windows Anda juga bisa menjalankan Start-Altaira.bat.
+3. Tekan J untuk Mockup 3D. Tekan K untuk mengatur kain dan mencetak.
+4. Buka Berkas > Buka proyek lalu pilih salah satu contoh di folder
+   Altaira-Studio/contoh/mockup. Setelah proyek terbuka, tekan J.
+5. Simpan proyek untuk menyimpan lembar aktif, katalog pribadi, kain
+   dan pengaturan 3D. Cadangkan file .altaira.json di luar folder aplikasi.
+
+Panduan dan contoh
+
+- Altaira_Galeri_Fase_5.pdf berisi cara pakai serta 24 contoh model.
+- Altaira-Studio/README.md berisi panduan lengkap.
+- Altaira-Studio/contoh/mockup/Cakra_Saturnus.glb bisa dibuka di penampil
+  GLB. Untuk mengeditnya di Altaira, pilih berkas .altaira.json.
+- Pratinjau 3D digunakan untuk mengevaluasi letak motif. Gunakan hasil dari
+  Kain & Cetak serta sampel fisik sebagai acuan produksi.
+
+Riwayat Git lokal (opsional)
+
+Aplikasi dapat digunakan tanpa Git. Jika Anda memerlukan riwayat pengembangan
+Fase I sampai V, pasang Git dan buka terminal di folder yang berisi file ini.
+Jalankan dua perintah berikut. Gunakan nama folder tujuan yang masih kosong.
+
+git clone --branch main Riwayat-Git/Altaira_Studio.bundle Altaira-Git
+git -C Altaira-Git log --oneline
+
+Folder Altaira-Git akan berisi kode serta riwayat. Sumber origin mengarah ke
+file bundle lokal. Tidak ada koneksi ke GitHub atau layanan penerbitan.
+Catatan penggunaan alamat lokal opsional terdapat di README.md.
